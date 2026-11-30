@@ -1,4 +1,7 @@
 # FILE-RECOVERY-USING-AUTOPSY-SOFTWARE
+# NAME : YAZHINI R R
+# REG NO : 212224100063
+# DATE : 29.11.2026
 
 ## AIM
 To use **Autopsy Digital Forensics Tool** to retrieve deleted files from a disk image.
@@ -72,6 +75,15 @@ Navigate to the "Deleted Files" section in Autopsy and examine or recover the de
 
 ## OUTPUT:
 Recovered Deleted File List and Details
+<img width="990" height="672" alt="Screenshot 2026-08-27 115222" src="https://github.com/user-attachments/assets/f1d5e968-9a13-43a9-b50c-2d9eba09fd9f" />
+<img width="1917" height="1198" alt="Screenshot 2026-08-27 115240" src="https://github.com/user-attachments/assets/324ab079-289e-4fec-9ff4-579ecb1d6206" />
+<img width="1103" height="736" alt="Screenshot 2026-08-27 115314" src="https://github.com/user-attachments/assets/f485e757-cbbd-438b-a9c7-522df2bf208c" />
+<img width="1287" height="841" alt="Screenshot 2026-08-27 115337" src="https://github.com/user-attachments/assets/42313184-7093-4e73-9b76-105a535b4c51" />
+<img width="1917" height="1192" alt="Screenshot 2026-08-27 115430" src="https://github.com/user-attachments/assets/33f9650d-afce-486b-982f-ca5300adcb89" />
+<img width="1917" height="1198" alt="Screenshot 2026-08-27 115504" src="https://github.com/user-attachments/assets/d85e17df-a2e2-47da-a5a4-9fa350140d46" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/826b53ab-ad52-41e2-879e-9e47fdd4184c" />
+<img width="1917" height="1198" alt="Screenshot 2026-08-31 135619" src="https://github.com/user-attachments/assets/5d246983-4081-4d73-b9a2-bfd8b296fb1d" />
+<img width="1917" height="1198" alt="Screenshot 2026-08-31 135637" src="https://github.com/user-attachments/assets/9d1fb002-383c-4544-9fca-f93a65e1baec" />
 
 ## RESULT:
 Deleted files were successfully retrieved and analyzed using Autopsy.
